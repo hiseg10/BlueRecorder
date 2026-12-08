@@ -1,0 +1,31 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Configurações e logs locais do usuário
+settings.json
+ffmpeg_log.txt
+
+# Logs e dumps de depuração
+*.log
+bridge_log.txt
+
+# Anotações e material de desenvolvimento (não versionado)
+docs/chat/
+
+# Gravações geradas
+rec_*.mp4
+rec_*.mkv
+rec_*.avi
+rec_*.webm
+
+# IDEs / editores
+.idea/
+.vscode/
+*.swp
